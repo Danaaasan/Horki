@@ -44,6 +44,13 @@ a {
   transition: background-color 0.3s, color 0.3s;
 }
 
+/* Эффект при наведении */
+a:hover {
+  background-color: #8b004f;
+  color: #ffffff;
+  box-shadow: 0 0 8px #d46fa3;
+}
+
 .section {
   margin: 30px auto;
   padding: 30px;
